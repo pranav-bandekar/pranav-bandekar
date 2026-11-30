@@ -122,14 +122,6 @@ Over the years, I've worked on mobile and web applications across different indu
 
 ---
 
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true)
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, exploring new technologies, discussing software engineering, and learning about interesting projects.
