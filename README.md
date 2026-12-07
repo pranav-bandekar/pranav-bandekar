@@ -128,7 +128,7 @@ I'm always interested in connecting with developers, exploring new technologies,
 
 - **GitHub:** [@pranav-bandekar](https://github.com/pranav-bandekar/pranav-bandekar)
 - **LinkedIn:** [Pranav Bandekar Profile](https://www.linkedin.com/in/pranav-bandekar-6a2758130/)
-- **Portfolio:** [Your Portfolio](YOUR_PORTFOLIO_URL)
+- **Portfolio:** [Pranav Bandekar Portfolio](https://pranav-portfolio-mu-pied.vercel.app/)
 - **Resume:** [Pranav Bandekar Resume](https://docs.google.com/document/d/1BI8BElfEht0vQL71jxqriOZ2tVBvuCIi812_cF7kLYU/edit?usp=sharing)
 - **Email:** pranav.bandekar1399@gmail.com
 
